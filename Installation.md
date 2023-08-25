@@ -1,6 +1,6 @@
 To add **ReflectAPI** to your plugin, add the following code below:
 
-## Maven implmentation
+## Maven
 
 ```xml
 <repository>
@@ -21,7 +21,7 @@ Replace the `Tag` with the current version which is in the jitpack badge.
 
 
 
-## Gradle implementation
+## Gradle
 
 ```gradle
 repositories {
